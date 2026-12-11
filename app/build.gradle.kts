@@ -15,7 +15,7 @@ android {
         versionName = "1.0"
         // Публичные MQTT-брокеры (работают «из коробки», без своего сервера). Можно поменять в приложении.
         buildConfigField("String", "BROKERS",
-            "\"wss://broker.emqx.io:8084/mqtt,wss://broker.hivemq.com:8884/mqtt,wss://test.mosquitto.org:8081/mqtt\"")
+            "\"wss://broker.emqx.io:8084/mqtt,wss://broker.hivemq.com:8884/mqtt,wss://test.mosquitto.org:8081/mqtt,wss://broker.connectmq.com:8084/mqtt\"")            
     }
     signingConfigs {
         create("keychat") {
